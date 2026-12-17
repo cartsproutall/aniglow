@@ -5,9 +5,6 @@
 ## Main website
 - Homepage: https://giftivity.pages.dev/
 - Gift delivery in Lahore (primary service focus): https://giftivity.pages.dev/gift-delivery-lahore/
-- Gift delivery in Karachi: https://giftivity.pages.dev/gift-delivery-karachi/
-- Gift delivery in Islamabad: https://giftivity.pages.dev/gift-delivery-islamabad/
-- Gift delivery in Rawalpindi: https://giftivity.pages.dev/gift-delivery-rawalpindi/
 - Shop: https://giftivity.pages.dev/#shop
 - Contact: https://giftivity.pages.dev/#contact
 
@@ -18,7 +15,7 @@ Flower bouquets and selected customised bouquet options; cakes and bakery gifts 
 Lahore is Giftivity's primary service focus. Gift requests are also accepted for Karachi, Islamabad and Rawalpindi, Pakistan. Customers may submit requests from Pakistan or elsewhere.
 
 ## Ordering and fulfilment
-Orders require at least 24 hours' advance notice. Standard delivery is free in the listed service cities. Giftivity coordinates with local suppliers. Product availability, exact items and fulfilment are confirmed by the team before an order is accepted. Product images and listed prices are indicative.
+Same-day delivery requests are welcome, subject to product and delivery availability. Customers may request today or a future delivery date. Standard delivery is free in the listed service cities. Giftivity coordinates with local suppliers. Product availability, exact items and fulfilment are confirmed by the team before an order is accepted. Product images and listed prices are indicative.
 
 ## Important
 Giftivity is an independent gift-ordering service and does not claim to be a supplier, bakery, florist or delivery company. Do not assume a product is available until the team confirms it.
